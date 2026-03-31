@@ -1,123 +1,190 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <title>Sorveteria Delícia</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background-color: #fff;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sorveteria Delícia</title>
 
-    header {
-      background-color: #ff69b4;
-      color: white;
-      padding: 20px;
-      text-align: center;
-    }
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
 
-    nav {
-      background: #ffc0cb;
-      padding: 10px;
-      text-align: center;
-    }
+/* HEADER */
+header {
+  background: linear-gradient(90deg, #ff69b4, #ff1493);
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
 
-    nav a {
-      margin: 10px;
-      text-decoration: none;
-      color: #333;
-      font-weight: bold;
-    }
+/* MENU */
+nav {
+  background: #ffc0cb;
+  text-align: center;
+  padding: 10px;
+}
 
-    .hero {
-      text-align: center;
-      padding: 40px;
-    }
+nav a {
+  margin: 10px;
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
 
-    .hero h1 {
-      color: #ff1493;
-    }
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+}
 
-    .menu {
-      padding: 20px;
-      text-align: center;
-    }
+.hero h1 {
+  color: #ff1493;
+}
 
-    .item {
-      margin: 10px;
-      padding: 10px;
-      border: 1px solid #ffc0cb;
-      border-radius: 10px;
-      display: inline-block;
-      width: 200px;
-    }
+/* BOTÃO */
+.btn {
+  background: #ff1493;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 20px;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 10px;
+}
 
-    .whatsapp {
-      position: fixed;
-      bottom: 20px;
-      right: 20px;
-      background: #25d366;
-      color: white;
-      padding: 15px;
-      border-radius: 50%;
-      font-size: 20px;
-      text-decoration: none;
-    }
+/* CARDÁPIO */
+.menu {
+  padding: 30px;
+  text-align: center;
+}
 
-    footer {
-      background: #ff69b4;
-      color: white;
-      text-align: center;
-      padding: 10px;
-      margin-top: 20px;
-    }
-  </style>
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.item {
+  border: 1px solid #ffc0cb;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 10px;
+  width: 200px;
+}
+
+.item h3 {
+  color: #ff1493;
+}
+
+/* SOBRE */
+.sobre {
+  background: #fff0f5;
+  padding: 30px;
+  text-align: center;
+}
+
+/* MAPA */
+.mapa {
+  text-align: center;
+  padding: 20px;
+}
+
+/* WHATSAPP */
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25d366;
+  color: white;
+  padding: 15px;
+  border-radius: 50%;
+  text-decoration: none;
+  font-size: 20px;
+}
+
+/* FOOTER */
+footer {
+  background: #ff69b4;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+</style>
+
 </head>
 
 <body>
 
 <header>
   <h1>Sorveteria Delícia</h1>
-  <p>Os melhores sorvetes da cidade 🍦</p>
+  <p>O melhor sorvete da cidade 🍦</p>
 </header>
 
 <nav>
   <a href="#menu">Cardápio</a>
+  <a href="#sobre">Sobre</a>
   <a href="#contato">Contato</a>
 </nav>
 
 <section class="hero">
   <h1>Bem-vindo!</h1>
-  <p>Venha experimentar nossos sabores incríveis 😍</p>
+  <p>Sabores incríveis esperando por você 😍</p>
+  <a class="btn" href="https://wa.me/5577981583044?text=Olá,%20quero%20fazer%20um%20pedido%20🍦" target="_blank">
+    Pedir Agora
+  </a>
 </section>
 
 <section id="menu" class="menu">
   <h2>Cardápio</h2>
 
-  <div class="item">
-    <h3>Chocolate</h3>
-    <p>R$ 5,00</p>
-  </div>
+  <div class="cards">
 
-  <div class="item">
-    <h3>Morango</h3>
-    <p>R$ 5,00</p>
-  </div>
+    <div class="item">
+      <h3>Chocolate</h3>
+      <p>R$ 5,00</p>
+    </div>
 
-  <div class="item">
-    <h3>Baunilha</h3>
-    <p>R$ 5,00</p>
+    <div class="item">
+      <h3>Morango</h3>
+      <p>R$ 5,00</p>
+    </div>
+
+    <div class="item">
+      <h3>Baunilha</h3>
+      <p>R$ 5,00</p>
+    </div>
+
+    <div class="item">
+      <h3>Açaí</h3>
+      <p>R$ 10,00</p>
+    </div>
+
+    <div class="item">
+      <h3>Milkshake</h3>
+      <p>R$ 12,00</p>
+    </div>
+
   </div>
+</section>
+
+<section id="sobre" class="sobre">
+  <h2>Sobre Nós</h2>
+  <p>Somos uma sorveteria especializada em sabores artesanais, feita com ingredientes de qualidade para oferecer a melhor experiência 🍨</p>
+</section>
+
+<section class="mapa" id="contato">
+  <h2>Localização</h2>
+
+  <iframe 
+    src="https://www.google.com/maps?q=Itapetinga+BA&output=embed"
+    width="90%" height="300" style="border:0;">
+  </iframe>
 
 </section>
 
-<section id="contato" class="menu">
-  <h2>Contato</h2>
-  <p>Peça pelo WhatsApp!</p>
-</section>
-
-<a class="whatsapp" href="https://wa.me/5577981583044" target="_blank">
+<a class="whatsapp" href="https://wa.me/5577981583044?text=Olá,%20vim%20pelo%20site%20🍦" target="_blank">
   💬
 </a>
 
@@ -127,3 +194,7 @@
 
 </body>
 </html>
+
+  
+   
+
